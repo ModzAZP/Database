@@ -1,5 +1,1755 @@
 [
   {
+    "question": "W-A-R-L-A-K-E-L-E",
+    "type": "Hewan",
+    "answer": "KELELAWAR"
+  },
+  {
+    "question": "K-A-L-A-J",
+    "type": "Hewan",
+    "answer": "JALAK"
+  },
+  {
+    "question": "G-U-N-A-T-I-L-K",
+    "type": "Hewan",
+    "answer": "KUTILANG"
+  },
+  {
+    "question": "K-U-R-T-E-U-K",
+    "type": "Hewan",
+    "answer": "TEKUKUR"
+  },
+  {
+    "question": "T-U-K-U-R-P-E-T",
+    "type": "Hewan",
+    "answer": "PERKUTUT"
+  },
+  {
+    "question": "O-B-E",
+    "type": "Hewan",
+    "answer": "BEO"
+  },
+  {
+    "question": "R-I-N-A-K-E",
+    "type": "Hewan",
+    "answer": "KENARI"
+  },
+  {
+    "question": "K-I-T-A-L-E-G",
+    "type": "Hewan",
+    "answer": "GELATIK"
+  },
+  {
+    "question": "P-A-K-A-K",
+    "type": "Hewan",
+    "answer": "KAKAP"
+  },
+  {
+    "question": "K-O-L-T-O-N-G",
+    "type": "Hewan",
+    "answer": "TONGKOL"
+  },
+  {
+    "question": "R-I-T-E",
+    "type": "Hewan",
+    "answer": "TERI"
+  },
+  {
+    "question": "N-I-T-A-P",
+    "type": "Hewan",
+    "answer": "PATIN"
+  },
+  {
+    "question": "R-A-J-I-U-M",
+    "type": "Hewan",
+    "answer": "MUJAIR"
+  },
+  {
+    "question": "L-A-N-I",
+    "type": "Hewan",
+    "answer": "NILA"
+  },
+  {
+    "question": "W-A-N-A-R-A",
+    "type": "Hewan",
+    "answer": "ARWANA"
+  },
+  {
+    "question": "G-O-N-G-U-D",
+    "type": "Hewan",
+    "answer": "DUGONG"
+  },
+  {
+    "question": "T-U-S-E-P",
+    "type": "Hewan",
+    "answer": "PESUT"
+  },
+  {
+    "question": "T-O-N-G-O-S",
+    "type": "Hewan",
+    "answer": "SOTONG"
+  },
+  {
+    "question": "L-U-S-U-B",
+    "type": "Hewan",
+    "answer": "BULUS"
+  },
+  {
+    "question": "G-I-N-G-L-I-R-E-N-G-T",
+    "type": "Hewan",
+    "answer": "TRENGGILING"
+  },
+  {
+    "question": "I-B-A-B",
+    "type": "Hewan",
+    "answer": "BABI"
+  },
+  {
+    "question": "J-A-N-G-N-A-M-E-N",
+    "type": "Hewan",
+    "answer": "MENJANGAN"
+  },
+  {
+    "question": "L-E-N-G-E-C",
+    "type": "Hewan",
+    "answer": "CELENG"
+  },
+  {
+    "question": "K-U-R-E-B",
+    "type": "Hewan",
+    "answer": "BERUK"
+  },
+  {
+    "question": "T-U-N-G-U-L",
+    "type": "Hewan",
+    "answer": "LUTUNG"
+  },
+  {
+    "question": "M-A-N-G-S-I-A",
+    "type": "Hewan",
+    "answer": "SIAMANG"
+  },
+  {
+    "question": "S-U-R-I-T-A-S",
+    "type": "Hewan",
+    "answer": "TARSIUS"
+  },
+  {
+    "question": "B-I-L-A-W-A",
+    "type": "Hewan",
+    "answer": "WALABI"
+  },
+  {
+    "question": "H-A-T-I-C",
+    "type": "Hewan",
+    "answer": "CITAH"
+  },
+  {
+    "question": "N-A-Y-E-H",
+    "type": "Hewan",
+    "answer": "HYENA"
+  },
+  {
+    "question": "M-A-U-P",
+    "type": "Hewan",
+    "answer": "PUMA"
+  },
+  {
+    "question": "K-A-L-A-P-A",
+    "type": "Hewan",
+    "answer": "ALPAKA"
+  },
+  {
+    "question": "G-A-N-K-U-K",
+    "type": "Hewan",
+    "answer": "KUKANG"
+  },
+  {
+    "question": "R-A-N-G-N-A-G-A",
+    "type": "Hewan",
+    "answer": "GARANGAN"
+  },
+  {
+    "question": "S-I-L-I-B-E-B",
+    "type": "Hewan",
+    "answer": "BELIBIS"
+  },
+  {
+    "question": "K-U-N-G-B-E-N-A-G",
+    "type": "Buah",
+    "answer": "BENGKUANG"
+  },
+  {
+    "question": "W-E-T-U-D",
+    "type": "Buah",
+    "answer": "DUWET"
+  },
+  {
+    "question": "K-O-W-O-G",
+    "type": "Buah",
+    "answer": "GOWOK"
+  },
+  {
+    "question": "M-A-N-G-B-A-L-J",
+    "type": "Buah",
+    "answer": "JAMBLANG"
+  },
+  {
+    "question": "M-A-N-G-K-E",
+    "type": "Buah",
+    "answer": "KEMANG"
+  },
+  {
+    "question": "T-U-N-I-K-E",
+    "type": "Buah",
+    "answer": "KENITU"
+  },
+  {
+    "question": "L-E-P-E-K",
+    "type": "Buah",
+    "answer": "KEPEL"
+  },
+  {
+    "question": "S-A-W-I-K-A-T",
+    "type": "Buah",
+    "answer": "KAWISTA"
+  },
+  {
+    "question": "R-A-N-T-O-L",
+    "type": "Buah",
+    "answer": "LONTAR"
+  },
+  {
+    "question": "J-A-M-A",
+    "type": "Buah",
+    "answer": "MAJA"
+  },
+  {
+    "question": "G-E-N-T-E-N-M",
+    "type": "Buah",
+    "answer": "MENTENG"
+  },
+  {
+    "question": "L-A-W-I-N-A-S",
+    "type": "Buah",
+    "answer": "SIWALAN"
+  },
+  {
+    "question": "P-A-H-I-N",
+    "type": "Buah",
+    "answer": "NIPAH"
+  },
+  {
+    "question": "M-U-R-E-K",
+    "type": "Buah",
+    "answer": "RUKEM"
+  },
+  {
+    "question": "N-I-T",
+    "type": "Buah",
+    "answer": "TIN"
+  },
+  {
+    "question": "R-A-T-U-I-Z",
+    "type": "Buah",
+    "answer": "ZURIAT"
+  },
+  {
+    "question": "R-I-B-E-A",
+    "type": "Buah",
+    "answer": "ARBEI"
+  },
+  {
+    "question": "K-U-D-U-M-E-N-G",
+    "type": "Buah",
+    "answer": "MENGKUDU"
+  },
+  {
+    "question": "L-U-M-P",
+    "type": "Buah",
+    "answer": "PLUM"
+  },
+  {
+    "question": "K-O-P-I-R-A-T",
+    "type": "Buah",
+    "answer": "APRIKOT"
+  },
+  {
+    "question": "R-O-L-E-K",
+    "type": "Sayuran",
+    "answer": "KELOR"
+  },
+  {
+    "question": "T-U-K-A-K",
+    "type": "Sayuran",
+    "answer": "KATUK"
+  },
+  {
+    "question": "K-I-R-I-N-E-K",
+    "type": "Sayuran",
+    "answer": "KENIKIR"
+  },
+  {
+    "question": "L-A-N-I-K-A",
+    "type": "Sayuran",
+    "answer": "KAILAN"
+  },
+  {
+    "question": "K-A-R-O",
+    "type": "Sayuran",
+    "answer": "OKRA"
+  },
+  {
+    "question": "T-I-B",
+    "type": "Sayuran",
+    "answer": "BIT"
+  },
+  {
+    "question": "B-I-U",
+    "type": "Sayuran",
+    "answer": "UBI"
+  },
+  {
+    "question": "D-U-N-G-A-G",
+    "type": "Sayuran",
+    "answer": "GADUNG"
+  },
+  {
+    "question": "B-I-L-I-M-E-G",
+    "type": "Sayuran",
+    "answer": "GEMBILI"
+  },
+  {
+    "question": "W-E-G-U-S",
+    "type": "Sayuran",
+    "answer": "SUWEG"
+  },
+  {
+    "question": "C-A-N-U-L-E",
+    "type": "Sayuran",
+    "answer": "LEUNCA"
+  },
+  {
+    "question": "K-O-T-A-K-E-K",
+    "type": "Sayuran",
+    "answer": "TEKOKAK"
+  },
+  {
+    "question": "P-A-R-K-I",
+    "type": "Sayuran",
+    "answer": "KAPRI"
+  },
+  {
+    "question": "L-E-D-A-I-K-E",
+    "type": "Sayuran",
+    "answer": "KEDELAI"
+  },
+  {
+    "question": "M-A-D-A-M-E-E",
+    "type": "Sayuran",
+    "answer": "EDAMAME"
+  },
+  {
+    "question": "R-U-B-U-B",
+    "type": "Makanan",
+    "answer": "BUBUR"
+  },
+  {
+    "question": "T-O-N-G-N-O-L",
+    "type": "Makanan",
+    "answer": "LONTONG"
+  },
+  {
+    "question": "L-E-C-E-P",
+    "type": "Makanan",
+    "answer": "PECEL"
+  },
+  {
+    "question": "K-E-L-A-B-S",
+    "type": "Makanan",
+    "answer": "SEBLAK"
+  },
+  {
+    "question": "L-O-C-I-K",
+    "type": "Makanan",
+    "answer": "CILOK"
+  },
+  {
+    "question": "L-I-M-O-C",
+    "type": "Makanan",
+    "answer": "CIMOL"
+  },
+  {
+    "question": "R-I-N-G-E-C",
+    "type": "Makanan",
+    "answer": "CIRENG"
+  },
+  {
+    "question": "L-O-S-E-R-I-S",
+    "type": "Makanan",
+    "answer": "RISOLES"
+  },
+  {
+    "question": "S-E-L-P-A-T",
+    "type": "Makanan",
+    "answer": "PASTEL"
+  },
+  {
+    "question": "P-E-R-M-E-L",
+    "type": "Makanan",
+    "answer": "LEMPER"
+  },
+  {
+    "question": "P-O-N-K-E-L",
+    "type": "Makanan",
+    "answer": "KLEPON"
+  },
+  {
+    "question": "B-I-R-A-S-E",
+    "type": "Makanan",
+    "answer": "SERABI"
+  },
+  {
+    "question": "M-A-P-E",
+    "type": "Makanan",
+    "answer": "APEM"
+  },
+  {
+    "question": "J-I-W-A-K",
+    "type": "Makanan",
+    "answer": "WAJIK"
+  },
+  {
+    "question": "L-O-D-O-D",
+    "type": "Makanan",
+    "answer": "DODOL"
+  },
+  {
+    "question": "T-U-K-E-G",
+    "type": "Makanan",
+    "answer": "GETUK"
+  },
+  {
+    "question": "N-A-N-G-J-E",
+    "type": "Makanan",
+    "answer": "JENANG"
+  },
+  {
+    "question": "K-I-M-B-A",
+    "type": "Makanan",
+    "answer": "BAKMI"
+  },
+  {
+    "question": "W-A-K-T-U-I-E",
+    "type": "Makanan",
+    "answer": "KWETIAU"
+  },
+  {
+    "question": "H-U-N-I-B",
+    "type": "Makanan",
+    "answer": "BIHUN"
+  },
+  {
+    "question": "P-A-C-I-C-A",
+    "type": "Makanan",
+    "answer": "CAPCAI"
+  },
+  {
+    "question": "S-E-N-G-T-O-N-G",
+    "type": "Makanan",
+    "answer": "TONGSENG"
+  },
+  {
+    "question": "L-E-N-G-K-E-N-G-T",
+    "type": "Makanan",
+    "answer": "TENGKLENG"
+  },
+  {
+    "question": "L-A-M-P-E",
+    "type": "Makanan",
+    "answer": "EMPAL"
+  },
+  {
+    "question": "S-E-P-E-P",
+    "type": "Makanan",
+    "answer": "PEPES"
+  },
+  {
+    "question": "T-R-I-K-A-S",
+    "type": "Profesi",
+    "answer": "AKTRIS"
+  },
+  {
+    "question": "M-A-T-P-A-S",
+    "type": "Profesi",
+    "answer": "SATPAM"
+  },
+  {
+    "question": "K-A-N-G-U-T",
+    "type": "Profesi",
+    "answer": "TUKANG"
+  },
+  {
+    "question": "R-O-N-D-A-M",
+    "type": "Profesi",
+    "answer": "MANDOR"
+  },
+  {
+    "question": "M-A-C-A-T",
+    "type": "Profesi",
+    "answer": "CAMAT"
+  },
+  {
+    "question": "R-U-H-A-L",
+    "type": "Profesi",
+    "answer": "LURAH"
+  },
+  {
+    "question": "P-U-T-I-B-A",
+    "type": "Profesi",
+    "answer": "BUPATI"
+  },
+  {
+    "question": "T-E-R-M-E-N-I",
+    "type": "Profesi",
+    "answer": "MENTERI"
+  },
+  {
+    "question": "B-U-R-U-N-G-E-R",
+    "type": "Profesi",
+    "answer": "GUBERNUR"
+  },
+  {
+    "question": "K-O-T-A-W-I-L-A",
+    "type": "Profesi",
+    "answer": "WALIKOTA"
+  },
+  {
+    "question": "L-O-M-P-A-T-I-D",
+    "type": "Profesi",
+    "answer": "DIPLOMAT"
+  },
+  {
+    "question": "L-U-K-O-N-S",
+    "type": "Profesi",
+    "answer": "KONSUL"
+  },
+  {
+    "question": "C-A-R-A-P-E-N-G-A",
+    "type": "Profesi",
+    "answer": "PENGACARA"
+  },
+  {
+    "question": "K-E-T-I-F-T-E-D",
+    "type": "Profesi",
+    "answer": "DETEKTIF"
+  },
+  {
+    "question": "P-O-R-T-E-R-E-R",
+    "type": "Profesi",
+    "answer": "REPORTER"
+  },
+  {
+    "question": "R-O-T-I-D-E",
+    "type": "Profesi",
+    "answer": "EDITOR"
+  },
+  {
+    "question": "S-E-N-D-E-R-I-A",
+    "type": "Profesi",
+    "answer": "DESAINER"
+  },
+  {
+    "question": "D-O-M-E-L",
+    "type": "Profesi",
+    "answer": "MODEL"
+  },
+  {
+    "question": "T-U-R-K-O-N-D-E-K",
+    "type": "Profesi",
+    "answer": "KONDEKTUR"
+  },
+  {
+    "question": "J-A-M-U-S-A-R-I-P",
+    "type": "Profesi",
+    "answer": "PRAMUSAJI"
+  },
+  {
+    "question": "S-A-T-R-I-B-A",
+    "type": "Profesi",
+    "answer": "BARISTA"
+  },
+  {
+    "question": "K-I-M-A-N-E-K",
+    "type": "Profesi",
+    "answer": "MEKANIK"
+  },
+  {
+    "question": "R-O-T-A-N-T-O-S",
+    "type": "Profesi",
+    "answer": "ASTRONOT"
+  },
+  {
+    "question": "G-O-B-I-O-L",
+    "type": "Profesi",
+    "answer": "BIOLOG"
+  },
+  {
+    "question": "R-A-W-A-J-E-N-A-S",
+    "type": "Profesi",
+    "answer": "SEJARAWAN"
+  },
+  {
+    "question": "K-A-B-N",
+    "type": "Tempat",
+    "answer": "BANK"
+  },
+  {
+    "question": "K-O-T-O",
+    "type": "Tempat",
+    "answer": "TOKO"
+  },
+  {
+    "question": "A-M-L",
+    "type": "Tempat",
+    "answer": "MAL"
+  },
+  {
+    "question": "J-A-R-A-P-E-N",
+    "type": "Tempat",
+    "answer": "PENJARA"
+  },
+  {
+    "question": "S-A-M-A-R-A",
+    "type": "Tempat",
+    "answer": "ASRAMA"
+  },
+  {
+    "question": "R-A-K-A-M",
+    "type": "Tempat",
+    "answer": "KAMAR"
+  },
+  {
+    "question": "U-A-G",
+    "type": "Tempat",
+    "answer": "GUA"
+  },
+  {
+    "question": "L-U-P-U-A",
+    "type": "Tempat",
+    "answer": "PULAU"
+  },
+  {
+    "question": "M-A-D-U-S-A-R",
+    "type": "Tempat",
+    "answer": "SAMUDRA"
+  },
+  {
+    "question": "B-E-L-A-H-M",
+    "type": "Tempat",
+    "answer": "LEMBAH"
+  },
+  {
+    "question": "K-U-T-I-B",
+    "type": "Tempat",
+    "answer": "BUKIT"
+  },
+  {
+    "question": "B-I-N-G-E-T",
+    "type": "Tempat",
+    "answer": "TEBING"
+  },
+  {
+    "question": "R-U-G-U-N",
+    "type": "Tempat",
+    "answer": "GURUN"
+  },
+  {
+    "question": "A-W-A-R",
+    "type": "Tempat",
+    "answer": "RAWA"
+  },
+  {
+    "question": "L-E-T-A-S",
+    "type": "Tempat",
+    "answer": "SELAT"
+  },
+  {
+    "question": "K-U-L-E-T",
+    "type": "Tempat",
+    "answer": "TELUK"
+  },
+  {
+    "question": "K-E-P-O-N-D-A-P-E",
+    "type": "Tempat",
+    "answer": "PADEPOKAN"
+  },
+  {
+    "question": "R-E-G-I-L-A",
+    "type": "Tempat",
+    "answer": "GALERI"
+  },
+  {
+    "question": "L-I-V-A",
+    "type": "Tempat",
+    "answer": "VILA"
+  },
+  {
+    "question": "G-A-R-E-M-D-A",
+    "type": "Tempat",
+    "answer": "DERMAGA"
+  },
+  {
+    "question": "G-E-N-T-A-R-A-N-G",
+    "type": "Kota",
+    "answer": "TANGERANG"
+  },
+  {
+    "question": "L-O-S-O",
+    "type": "Kota",
+    "answer": "SOLO"
+  },
+  {
+    "question": "K-A-R-Y-A-T-O-G-A-Y",
+    "type": "Kota",
+    "answer": "YOGYAKARTA"
+  },
+  {
+    "question": "R-E-B-O-N-C-I",
+    "type": "Kota",
+    "answer": "CIREBON"
+  },
+  {
+    "question": "R-A-G-U-T",
+    "type": "Kota",
+    "answer": "GARUT"
+  },
+  {
+    "question": "M-A-S-A-Y-A-K-I-L-A-T",
+    "type": "Kota",
+    "answer": "TASIKMALAYA"
+  },
+  {
+    "question": "R-A-N-G-E-S",
+    "type": "Kota",
+    "answer": "SERANG"
+  },
+  {
+    "question": "G-O-N-C-E-L-I",
+    "type": "Kota",
+    "answer": "CILEGON"
+  },
+  {
+    "question": "L-E-N-G-G-A-M-A",
+    "type": "Kota",
+    "answer": "MAGELANG"
+  },
+  {
+    "question": "D-I-R-I-K-E",
+    "type": "Kota",
+    "answer": "KEDIRI"
+  },
+  {
+    "question": "T-A-R-B-I-L",
+    "type": "Kota",
+    "answer": "BLITAR"
+  },
+  {
+    "question": "R-A-M-A-T-A-M",
+    "type": "Kota",
+    "answer": "MATARAM"
+  },
+  {
+    "question": "P-U-N-G-K-A",
+    "type": "Kota",
+    "answer": "KUPANG"
+  },
+  {
+    "question": "R-A-Y-A-P-U-J-A",
+    "type": "Kota",
+    "answer": "JAYAPURA"
+  },
+  {
+    "question": "T-A-M-B-A",
+    "type": "Kota",
+    "answer": "BATAM"
+  },
+  {
+    "question": "G-A-R-A-N-P",
+    "type": "Benda",
+    "answer": "PARANG"
+  },
+  {
+    "question": "T-E-L-U-R-I-C",
+    "type": "Benda",
+    "answer": "CELURIT"
+  },
+  {
+    "question": "K-O-P-E-S",
+    "type": "Benda",
+    "answer": "SEKOP"
+  },
+  {
+    "question": "S-I-N-G-G-I-L",
+    "type": "Benda",
+    "answer": "LINGGIS"
+  },
+  {
+    "question": "R-I-K-I-K",
+    "type": "Benda",
+    "answer": "KIKIR"
+  },
+  {
+    "question": "H-A-T-A-P",
+    "type": "Benda",
+    "answer": "PAHAT"
+  },
+  {
+    "question": "L-A-M-P-A-S",
+    "type": "Benda",
+    "answer": "AMPLAS"
+  },
+  {
+    "question": "T-E-R-A-M-E-N",
+    "type": "Benda",
+    "answer": "METERAN"
+  },
+  {
+    "question": "L-A-N-G-S-E",
+    "type": "Benda",
+    "answer": "SELANG"
+  },
+  {
+    "question": "N-A-R-E-K",
+    "type": "Benda",
+    "answer": "KERAN"
+  },
+  {
+    "question": "T-O-N-G-G-E-N",
+    "type": "Benda",
+    "answer": "GENTONG"
+  },
+  {
+    "question": "K-U-N-G-T-U",
+    "type": "Benda",
+    "answer": "TUNGKU"
+  },
+  {
+    "question": "N-A-D-G-A-N-D",
+    "type": "Benda",
+    "answer": "DANDANG"
+  },
+  {
+    "question": "R-I-N-G-S-A-N-A",
+    "type": "Benda",
+    "answer": "SARINGAN"
+  },
+  {
+    "question": "T-U-R-A-P-A-N",
+    "type": "Benda",
+    "answer": "PARUTAN"
+  },
+  {
+    "question": "S-U-K-U-N-A-K",
+    "type": "Benda",
+    "answer": "KUKUSAN"
+  },
+  {
+    "question": "R-E-N-D-E-L-B",
+    "type": "Benda",
+    "answer": "BLENDER"
+  },
+  {
+    "question": "K-E-R-M-I-S",
+    "type": "Benda",
+    "answer": "MIKSER"
+  },
+  {
+    "question": "N-O-V-E",
+    "type": "Benda",
+    "answer": "OVEN"
+  },
+  {
+    "question": "P-E-N-S-E-R-D-I-S",
+    "type": "Benda",
+    "answer": "DISPENSER"
+  },
+  {
+    "question": "K-O-R-T-E-P-O-Y-R",
+    "type": "Benda",
+    "answer": "PROYEKTOR"
+  },
+  {
+    "question": "F-O-R-M-O-N-I-K",
+    "type": "Benda",
+    "answer": "MIKROFON"
+  },
+  {
+    "question": "P-O-T-L-A-P",
+    "type": "Benda",
+    "answer": "LAPTOP"
+  },
+  {
+    "question": "D-O-M-E-M",
+    "type": "Benda",
+    "answer": "MODEM"
+  },
+  {
+    "question": "P-E-R-I-N-T-R",
+    "type": "Benda",
+    "answer": "PRINTER"
+  },
+  {
+    "question": "N-A-P-A-P",
+    "type": "Benda",
+    "answer": "PAPAN"
+  },
+  {
+    "question": "L-U-P-E-N-P",
+    "type": "Benda",
+    "answer": "PULPEN"
+  },
+  {
+    "question": "T-U-R-A-N-A",
+    "type": "Benda",
+    "answer": "RAUTAN"
+  },
+  {
+    "question": "P-E-L-T-E-R-S",
+    "type": "Benda",
+    "answer": "STEPLER"
+  },
+  {
+    "question": "P-I-L-K",
+    "type": "Benda",
+    "answer": "KLIP"
+  },
+  {
+    "question": "A-P-M",
+    "type": "Benda",
+    "answer": "MAP"
+  },
+  {
+    "question": "S-E-L-A-R-N",
+    "type": "Benda",
+    "answer": "RANSEL"
+  },
+  {
+    "question": "B-A-Y-A-K-E",
+    "type": "Benda",
+    "answer": "KEBAYA"
+  },
+  {
+    "question": "T-I-K-A-B",
+    "type": "Benda",
+    "answer": "BATIK"
+  },
+  {
+    "question": "Y-A-L-S",
+    "type": "Benda",
+    "answer": "SYAL"
+  },
+  {
+    "question": "W-A-R-M-A",
+    "type": "Tumbuhan",
+    "answer": "MAWAR"
+  },
+  {
+    "question": "L-I-M-A-T-E",
+    "type": "Tumbuhan",
+    "answer": "MELATI"
+  },
+  {
+    "question": "G-E-R-A-N-G-K",
+    "type": "Tumbuhan",
+    "answer": "ANGGREK"
+  },
+  {
+    "question": "J-A-M-B-O-K-A",
+    "type": "Tumbuhan",
+    "answer": "KAMBOJA"
+  },
+  {
+    "question": "R-A-T-I-T-A-E",
+    "type": "Tumbuhan",
+    "answer": "TERATAI"
+  },
+  {
+    "question": "G-I-L-A-N-E-T",
+    "type": "Bagian Tubuh",
+    "answer": "TELINGA"
+  },
+  {
+    "question": "G-A-N-T-A-N",
+    "type": "Bagian Tubuh",
+    "answer": "TANGAN"
+  },
+  {
+    "question": "T-U-L-U-T",
+    "type": "Bagian Tubuh",
+    "answer": "LUTUT"
+  },
+  {
+    "question": "D-U-P-A-N-K",
+    "type": "Bagian Tubuh",
+    "answer": "PUNDAK"
+  },
+  {
+    "question": "T-U-M-B-A-R",
+    "type": "Bagian Tubuh",
+    "answer": "RAMBUT"
+  },
+  {
+    "question": "G-O-N-K-A-L",
+    "type": "Hewan",
+    "answer": "KALONG"
+  },
+  {
+    "question": "R-A-M-C-A",
+    "type": "Hewan",
+    "answer": "CAMAR"
+  },
+  {
+    "question": "K-A-N-P-I-L-E",
+    "type": "Hewan",
+    "answer": "PELIKAN"
+  },
+  {
+    "question": "G-O-M-I-N-F-L-A",
+    "type": "Hewan",
+    "answer": "FLAMINGO"
+  },
+  {
+    "question": "G-E-N-D-B-N-A",
+    "type": "Hewan",
+    "answer": "BANDENG"
+  },
+  {
+    "question": "M-E-R-G-A-U",
+    "type": "Hewan",
+    "answer": "GURAME"
+  },
+  {
+    "question": "T-U-L-B-E",
+    "type": "Hewan",
+    "answer": "BELUT"
+  },
+  {
+    "question": "G-A-R-N-E-K",
+    "type": "Hewan",
+    "answer": "KERANG"
+  },
+  {
+    "question": "R-E-T-S-B-O-L",
+    "type": "Hewan",
+    "answer": "LOBSTER"
+  },
+  {
+    "question": "B-A-N-G-L-E-K-A",
+    "type": "Hewan",
+    "answer": "KELABANG"
+  },
+  {
+    "question": "P-A-Y-R-A",
+    "type": "Hewan",
+    "answer": "RAYAP"
+  },
+  {
+    "question": "W-O-N-A-T",
+    "type": "Hewan",
+    "answer": "TAWON"
+  },
+  {
+    "question": "K-E-T-K-O",
+    "type": "Hewan",
+    "answer": "TOKEK"
+  },
+  {
+    "question": "L-A-D-K-A",
+    "type": "Hewan",
+    "answer": "KADAL"
+  },
+  {
+    "question": "N-U-I-G-P-N-I",
+    "type": "Hewan",
+    "answer": "PINGUIN"
+  },
+  {
+    "question": "R-I-S-U-A-K-A",
+    "type": "Hewan",
+    "answer": "KASUARI"
+  },
+  {
+    "question": "K-A-W-U-L",
+    "type": "Hewan",
+    "answer": "LUWAK"
+  },
+  {
+    "question": "T-E-R-S-H-M-A",
+    "type": "Hewan",
+    "answer": "HAMSTER"
+  },
+  {
+    "question": "T-U-R-M-A-M",
+    "type": "Hewan",
+    "answer": "MARMUT"
+  },
+  {
+    "question": "O-A-N-A",
+    "type": "Hewan",
+    "answer": "ANOA"
+  },
+  {
+    "question": "U-K-D-U",
+    "type": "Buah",
+    "answer": "DUKU"
+  },
+  {
+    "question": "G-O-N-D-K-E-D-N-O",
+    "type": "Buah",
+    "answer": "KEDONDONG"
+  },
+  {
+    "question": "P-A-K-C-E-D-M-E",
+    "type": "Buah",
+    "answer": "CEMPEDAK"
+  },
+  {
+    "question": "W-I-K-I",
+    "type": "Buah",
+    "answer": "KIWI"
+  },
+  {
+    "question": "K-I-S-P-R-E",
+    "type": "Buah",
+    "answer": "PERSIK"
+  },
+  {
+    "question": "T-U-N-Z-A-I",
+    "type": "Buah",
+    "answer": "ZAITUN"
+  },
+  {
+    "question": "S-A-T-G-L-A-N",
+    "type": "Buah",
+    "answer": "LANGSAT"
+  },
+  {
+    "question": "D-A-R-I-N-A-G-A",
+    "type": "Buah",
+    "answer": "GANDARIA"
+  },
+  {
+    "question": "S-E-N-K-R-E",
+    "type": "Buah",
+    "answer": "KERSEN"
+  },
+  {
+    "question": "R-P-I",
+    "type": "Buah",
+    "answer": "PIR"
+  },
+  {
+    "question": "C-O-Y-K-A-P",
+    "type": "Sayuran",
+    "answer": "PAKCOY"
+  },
+  {
+    "question": "G-U-S-P-A-R-A-S-A",
+    "type": "Sayuran",
+    "answer": "ASPARAGUS"
+  },
+  {
+    "question": "K-I-N-I-U-Z",
+    "type": "Sayuran",
+    "answer": "ZUKINI"
+  },
+  {
+    "question": "B-A-K-L-O",
+    "type": "Sayuran",
+    "answer": "LOBAK"
+  },
+  {
+    "question": "J-E-R-G-N-E",
+    "type": "Sayuran",
+    "answer": "GENJER"
+  },
+  {
+    "question": "C-A-I-K-U",
+    "type": "Sayuran",
+    "answer": "KUCAI"
+  },
+  {
+    "question": "G-O-N-Y-O",
+    "type": "Sayuran",
+    "answer": "OYONG"
+  },
+  {
+    "question": "T-A-I-P-E",
+    "type": "Sayuran",
+    "answer": "PETAI"
+  },
+  {
+    "question": "K-O-N-G-L-E-J",
+    "type": "Sayuran",
+    "answer": "JENGKOL"
+  },
+  {
+    "question": "L-A-S-T-A",
+    "type": "Sayuran",
+    "answer": "TALAS"
+  },
+  {
+    "question": "T-E-S-A",
+    "type": "Makanan",
+    "answer": "SATE"
+  },
+  {
+    "question": "T-O-O-S",
+    "type": "Makanan",
+    "answer": "SOTO"
+  },
+  {
+    "question": "D-E-G-G-U",
+    "type": "Makanan",
+    "answer": "GUDEG"
+  },
+  {
+    "question": "K-E-P-M-E-P",
+    "type": "Makanan",
+    "answer": "PEMPEK"
+  },
+  {
+    "question": "W-O-N-R-A",
+    "type": "Makanan",
+    "answer": "RAWON"
+  },
+  {
+    "question": "R-O-P-O",
+    "type": "Makanan",
+    "answer": "OPOR"
+  },
+  {
+    "question": "P-E-M-E-T",
+    "type": "Makanan",
+    "answer": "TEMPE"
+  },
+  {
+    "question": "H-U-T-A",
+    "type": "Makanan",
+    "answer": "TAHU"
+  },
+  {
+    "question": "M-A-Y-S-O-I",
+    "type": "Makanan",
+    "answer": "SIOMAY"
+  },
+  {
+    "question": "G-O-R-T-A-B-A",
+    "type": "Makanan",
+    "answer": "BATAGOR"
+  },
+  {
+    "question": "S-E-N-D-O",
+    "type": "Profesi",
+    "answer": "DOSEN"
+  },
+  {
+    "question": "D-A-N-B-I",
+    "type": "Profesi",
+    "answer": "BIDAN"
+  },
+  {
+    "question": "S-A-K-J-A",
+    "type": "Profesi",
+    "answer": "JAKSA"
+  },
+  {
+    "question": "R-I-S-N-A-T-O",
+    "type": "Profesi",
+    "answer": "NOTARIS"
+  },
+  {
+    "question": "T-A-N-K-U-N-A",
+    "type": "Profesi",
+    "answer": "AKUNTAN"
+  },
+  {
+    "question": "R-I-P-E-N-A",
+    "type": "Profesi",
+    "answer": "PENARI"
+  },
+  {
+    "question": "N-I-P-E-T-A",
+    "type": "Profesi",
+    "answer": "PETANI"
+  },
+  {
+    "question": "N-A-K-P-E-R-T-E",
+    "type": "Profesi",
+    "answer": "PETERNAK"
+  },
+  {
+    "question": "H-I-T-J-A-P-E-N",
+    "type": "Profesi",
+    "answer": "PENJAHIT"
+  },
+  {
+    "question": "M-U-G-A-P-R-I-R-A",
+    "type": "Profesi",
+    "answer": "PRAMUGARI"
+  },
+  {
+    "question": "J-A-G-E-R-E",
+    "type": "Tempat",
+    "answer": "GEREJA"
+  },
+  {
+    "question": "R-A-P-U",
+    "type": "Tempat",
+    "answer": "PURA"
+  },
+  {
+    "question": "R-A-V-I-H-A",
+    "type": "Tempat",
+    "answer": "VIHARA"
+  },
+  {
+    "question": "P-U-S-K-M-A",
+    "type": "Tempat",
+    "answer": "KAMPUS"
+  },
+  {
+    "question": "B-U-N-K-E",
+    "type": "Tempat",
+    "answer": "KEBUN"
+  },
+  {
+    "question": "L-A-M-K-O",
+    "type": "Tempat",
+    "answer": "KOLAM"
+  },
+  {
+    "question": "D-A-N-G-U-G",
+    "type": "Tempat",
+    "answer": "GUDANG"
+  },
+  {
+    "question": "L-E-K-G-N-E-B",
+    "type": "Tempat",
+    "answer": "BENGKEL"
+  },
+  {
+    "question": "T-I-N-K-N-A",
+    "type": "Tempat",
+    "answer": "KANTIN"
+  },
+  {
+    "question": "N-U-S-I-A-T-S",
+    "type": "Tempat",
+    "answer": "STASIUN"
+  },
+  {
+    "question": "R-T-A-J-A-K-A",
+    "type": "Kota",
+    "answer": "JAKARTA"
+  },
+  {
+    "question": "R-A-N-G-S-A-M-E",
+    "type": "Kota",
+    "answer": "SEMARANG"
+  },
+  {
+    "question": "S-A-R-M-A-K-S-A",
+    "type": "Kota",
+    "answer": "MAKASSAR"
+  },
+  {
+    "question": "M-E-L-B-A-N-G-P-A",
+    "type": "Kota",
+    "answer": "PALEMBANG"
+  },
+  {
+    "question": "D-A-N-G-P-A",
+    "type": "Kota",
+    "answer": "PADANG"
+  },
+  {
+    "question": "S-A-R-P-A-D-E-N",
+    "type": "Kota",
+    "answer": "DENPASAR"
+  },
+  {
+    "question": "D-O-M-A-N-A",
+    "type": "Kota",
+    "answer": "MANADO"
+  },
+  {
+    "question": "K-A-N-T-I-P-O-N-A",
+    "type": "Kota",
+    "answer": "PONTIANAK"
+  },
+  {
+    "question": "S-I-K-A-B-E",
+    "type": "Kota",
+    "answer": "BEKASI"
+  },
+  {
+    "question": "K-O-P-D-E",
+    "type": "Kota",
+    "answer": "DEPOK"
+  },
+  {
+    "question": "K-E-T-J-A",
+    "type": "Benda",
+    "answer": "JAKET"
+  },
+  {
+    "question": "P-I-M-R-O",
+    "type": "Benda",
+    "answer": "ROMPI"
+  },
+  {
+    "question": "R-U-N-G-S-A",
+    "type": "Benda",
+    "answer": "SARUNG"
+  },
+  {
+    "question": "R-E-I-S-P",
+    "type": "Benda",
+    "answer": "SPREI"
+  },
+  {
+    "question": "D-E-N-G-O-R",
+    "type": "Benda",
+    "answer": "GORDEN"
+  },
+  {
+    "question": "L-A-T-F-E-S-W-A",
+    "type": "Benda",
+    "answer": "WASTAFEL"
+  },
+  {
+    "question": "P-U-R-K-A",
+    "type": "Benda",
+    "answer": "KAPUR"
+  },
+  {
+    "question": "D-O-L-P-I-S",
+    "type": "Benda",
+    "answer": "SPIDOL"
+  },
+  {
+    "question": "L-O-P-P-A-M",
+    "type": "Benda",
+    "answer": "AMPLOP"
+  },
+  {
+    "question": "G-O-N-K-P-R-A",
+    "type": "Benda",
+    "answer": "PRANGKO"
+  },
+  {
+    "question": "R-A-N-K-O",
+    "type": "Benda",
+    "answer": "KORAN"
+  },
+  {
+    "question": "L-A-H-J-A-M-A",
+    "type": "Benda",
+    "answer": "MAJALAH"
+  },
+  {
+    "question": "D-E-R-K-A-N-E-L",
+    "type": "Benda",
+    "answer": "KALENDER"
+  },
+  {
+    "question": "D-I-O-R-A",
+    "type": "Benda",
+    "answer": "RADIO"
+  },
+  {
+    "question": "R-A-I-T-E-B-A",
+    "type": "Benda",
+    "answer": "BATERAI"
+  },
+  {
+    "question": "K-E-L-R-A-S-A",
+    "type": "Benda",
+    "answer": "SAKELAR"
+  },
+  {
+    "question": "K-O-T-E",
+    "type": "Benda",
+    "answer": "TEKO"
+  },
+  {
+    "question": "B-E-K-C-O",
+    "type": "Benda",
+    "answer": "COBEK"
+  },
+  {
+    "question": "N-A-N-L-E-T-A",
+    "type": "Benda",
+    "answer": "TALENAN"
+  },
+  {
+    "question": "P-A-N-M-A-N",
+    "type": "Benda",
+    "answer": "NAMPAN"
+  },
+  {
+    "question": "K-E-B-E-B",
+    "type": "Hewan",
+    "answer": "BEBEK"
+  },
+  {
+    "question": "A-K-R-M-E",
+    "type": "Hewan",
+    "answer": "MERAK"
+  },
+  {
+    "question": "B-H-U-R-A",
+    "type": "Hewan",
+    "answer": "RUBAH"
+  },
+  {
+    "question": "P-U-T-S-I",
+    "type": "Hewan",
+    "answer": "SIPUT"
+  },
+  {
+    "question": "D-O-K-O-K",
+    "type": "Hewan",
+    "answer": "KODOK"
+  },
+  {
+    "question": "L-A-R-I-G-O",
+    "type": "Hewan",
+    "answer": "GORILA"
+  },
+  {
+    "question": "T-A-P-I-R-E-M",
+    "type": "Hewan",
+    "answer": "MERPATI"
+  },
+  {
+    "question": "U-R-G-A-N-U-K",
+    "type": "Hewan",
+    "answer": "KANGURU"
+  },
+  {
+    "question": "L-A-G-A-R-I-S-E",
+    "type": "Hewan",
+    "answer": "SERIGALA"
+  },
+  {
+    "question": "K-I-R-K-A-N-G-J",
+    "type": "Hewan",
+    "answer": "JANGKRIK"
+  },
+  {
+    "question": "K-U-P-A-T-L-A",
+    "type": "Buah",
+    "answer": "ALPUKAT"
+  },
+  {
+    "question": "G-I-M-B-E-N-I-L-B",
+    "type": "Buah",
+    "answer": "BELIMBING"
+  },
+  {
+    "question": "W-A-H-L-E-B",
+    "type": "Buah",
+    "answer": "BLEWAH"
+  },
+  {
+    "question": "R-U-K-M-A",
+    "type": "Buah",
+    "answer": "KURMA"
+  },
+  {
+    "question": "A-O-M-T-A",
+    "type": "Buah",
+    "answer": "MATOA"
+  },
+  {
+    "question": "K-U-S-N-U",
+    "type": "Buah",
+    "answer": "SUKUN"
+  },
+  {
+    "question": "K-E-N-G-L-E-G-N",
+    "type": "Buah",
+    "answer": "LENGKENG"
+  },
+  {
+    "question": "R-I-D-E-L-E-S",
+    "type": "Sayuran",
+    "answer": "SELEDRI"
+  },
+  {
+    "question": "D-A-L-A-S-E",
+    "type": "Sayuran",
+    "answer": "SELADA"
+  },
+  {
+    "question": "G-U-N-B-E-R",
+    "type": "Sayuran",
+    "answer": "REBUNG"
+  },
+  {
+    "question": "P-I-R-I-C-E-K",
+    "type": "Sayuran",
+    "answer": "KECIPIR"
+  },
+  {
+    "question": "M-I-N-G-A-K-E",
+    "type": "Sayuran",
+    "answer": "KEMANGI"
+  },
+  {
+    "question": "K-O-N-G-N-I-G-S",
+    "type": "Sayuran",
+    "answer": "SINGKONG"
+  },
+  {
+    "question": "K-O-S-B-A",
+    "type": "Makanan",
+    "answer": "BAKSO"
+  },
+  {
+    "question": "G-A-N-D-E-N-R",
+    "type": "Makanan",
+    "answer": "RENDANG"
+  },
+  {
+    "question": "P-A-T-U-T-E-K",
+    "type": "Makanan",
+    "answer": "KETUPAT"
+  },
+  {
+    "question": "K-A-B-A-T-R-A-M",
+    "type": "Makanan",
+    "answer": "MARTABAK"
+  },
+  {
+    "question": "P-U-K-U-R-E-K",
+    "type": "Makanan",
+    "answer": "KERUPUK"
+  },
+  {
+    "question": "R-O-T-K-A",
+    "type": "Profesi",
+    "answer": "AKTOR"
+  },
+  {
+    "question": "S-U-L-I-P-E-N",
+    "type": "Profesi",
+    "answer": "PENULIS"
+  },
+  {
+    "question": "K-E-T-A-S-I-R",
+    "type": "Profesi",
+    "answer": "ARSITEK"
+  },
+  {
+    "question": "N-A-T-A-R-W-A-W",
+    "type": "Profesi",
+    "answer": "WARTAWAN"
+  },
+  {
+    "question": "T-I-R-M-O-N",
+    "type": "Profesi",
+    "answer": "MONTIR"
+  },
+  {
+    "question": "K-E-R-E-T-O-P-A",
+    "type": "Profesi",
+    "answer": "APOTEKER"
+  },
+  {
+    "question": "T-A-N-I-A-P",
+    "type": "Tempat",
+    "answer": "PANTAI"
+  },
+  {
+    "question": "U-N-A-D-A",
+    "type": "Tempat",
+    "answer": "DANAU"
+  },
+  {
+    "question": "S-E-M-U-M-U",
+    "type": "Tempat",
+    "answer": "MUSEUM"
+  },
+  {
+    "question": "D-I-J-S-A-M",
+    "type": "Tempat",
+    "answer": "MASJID"
+  },
+  {
+    "question": "P-O-K-O-S-I-B",
+    "type": "Tempat",
+    "answer": "BIOSKOP"
+  },
+  {
+    "question": "H-U-B-A-N-L-E-P-A",
+    "type": "Tempat",
+    "answer": "PELABUHAN"
+  },
+  {
+    "question": "N-A-D-E-M",
+    "type": "Kota",
+    "answer": "MEDAN"
+  },
+  {
+    "question": "G-U-N-D-A-N-B",
+    "type": "Kota",
+    "answer": "BANDUNG"
+  },
+  {
+    "question": "Y-A-B-A-R-U-S-A",
+    "type": "Kota",
+    "answer": "SURABAYA"
+  },
+  {
+    "question": "G-A-L-A-N-M",
+    "type": "Kota",
+    "answer": "MALANG"
+  },
+  {
+    "question": "T-U-M-I-L-E-S",
+    "type": "Benda",
+    "answer": "SELIMUT"
+  },
+  {
+    "question": "P-E-R-T-A-K",
+    "type": "Benda",
+    "answer": "KARPET"
+  },
+  {
+    "question": "S-U-P-A-H-G-N-E-P",
+    "type": "Benda",
+    "answer": "PENGHAPUS"
+  },
+  {
+    "question": "S-I-R-A-G-G-N-E-P",
+    "type": "Benda",
+    "answer": "PENGGARIS"
+  },
+  {
+    "question": "S-A-M-P-O-K",
+    "type": "Benda",
+    "answer": "KOMPAS"
+  },
+  {
+    "question": "G-O-N-P-O-R-E-T",
+    "type": "Benda",
+    "answer": "TEROPONG"
+  },
+  {
     
     "question": "P-L-A-N-Y-E-A",
     "type": "Profesi",
